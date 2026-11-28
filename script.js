@@ -159,7 +159,7 @@ form.addEventListener('submit', async event => {
     if (!chosen) throw new Error('Invalid package in registration response');
     registrationId.textContent = result.registrationId;
     document.getElementById('paymentAmount').textContent = details.package === 'internationalPhysical'
-      ? 'Pay a ₦1,000,000 deposit for visa processing. The remaining ₦2,500,000 is payable after visa issuance.'
+      ? 'Package price: ₦3,500,000. Contact our team for payment arrangements.'
       : details.package === 'ukResidents'
         ? 'Package price: £250.'
         : 'Package price: ₦100,000 Early Bird / ₦150,000 Standard. Contact our team if you are unsure which price applies.';

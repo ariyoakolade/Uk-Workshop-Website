@@ -10,8 +10,8 @@ open WhatsApp to attach and send their receipt. Neither showing bank details
 nor opening WhatsApp verifies payment or confirms a place; staff must verify
 transfers separately. There is no Paystack integration.
 
-The International Physical package requires a ₦1,000,000 deposit for visa
-processing, with the remaining ₦2,500,000 payable after visa issuance.
+The International Physical package is priced at ₦3,500,000. Contact the team
+for payment arrangements.
 Nigeria / Online displays both Early Bird and Standard prices; the team should
 confirm which price applies when necessary.
 
